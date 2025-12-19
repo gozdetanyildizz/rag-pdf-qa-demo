@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.env
+.venv/
+venv/
+env/
+
+.DS_Store
+
+# Streamlit
+.streamlit/
+
+# Outputs / temp
+uploads/
+data/
+tmp/
+*.faiss
+*.pkl
+*.index
+
+# Jupyter
+.ipynb_checkpoints/
